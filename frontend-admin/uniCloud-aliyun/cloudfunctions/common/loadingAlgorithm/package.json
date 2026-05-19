@@ -1,0 +1,6 @@
+{
+  "name": "loadingAlgorithm",
+  "version": "1.0.0",
+  "description": "3D 装箱算法共用模块（车型数据 + Extreme Point 策略）",
+  "main": "index.js"
+}

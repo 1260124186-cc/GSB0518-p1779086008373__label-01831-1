@@ -17,7 +17,8 @@
     "noFallthroughCasesInSwitch": true,
     "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["src/*"],
+      "@shared/*": ["uniCloud-aliyun/cloudfunctions/common/loadingAlgorithm/*"]
     },
     "types": ["@dcloudio/types"]
   },
@@ -25,7 +26,8 @@
     "src/**/*.ts",
     "src/**/*.d.ts",
     "src/**/*.tsx",
-    "src/**/*.vue"
+    "src/**/*.vue",
+    "uniCloud-aliyun/cloudfunctions/common/loadingAlgorithm/**/*.d.ts"
   ],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
