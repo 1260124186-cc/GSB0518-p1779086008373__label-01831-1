@@ -3,3 +3,4 @@ dist/
 .DS_Store
 *.local
 unpackage/
+uniCloud-aliyun/cloudfunctions/cargo-loader/shared/
