@@ -1,0 +1,74 @@
+{
+  "bsonType": "object",
+  "required": ["cargoList", "plan", "createdAt"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": true
+  },
+  "properties": {
+    "_id": {
+      "description": "方案记录ID"
+    },
+    "cargoList": {
+      "bsonType": "array",
+      "description": "货物列表",
+      "items": {
+        "bsonType": "object",
+        "required": ["name", "length", "width", "height", "weight", "quantity"],
+        "properties": {
+          "id": { "bsonType": "string", "description": "货物ID" },
+          "name": { "bsonType": "string", "description": "货物名称" },
+          "length": { "bsonType": "double", "description": "长度(cm)" },
+          "width": { "bsonType": "double", "description": "宽度(cm)" },
+          "height": { "bsonType": "double", "description": "高度(cm)" },
+          "weight": { "bsonType": "double", "description": "重量(kg)" },
+          "quantity": { "bsonType": "int", "description": "数量" },
+          "color": { "bsonType": "string", "description": "展示颜色" }
+        }
+      }
+    },
+    "plan": {
+      "bsonType": "object",
+      "description": "装载方案",
+      "properties": {
+        "vehicle": {
+          "bsonType": "object",
+          "description": "车型信息",
+          "properties": {
+            "id": { "bsonType": "string" },
+            "name": { "bsonType": "string" },
+            "category": { "bsonType": "string" },
+            "volume": { "bsonType": "double" },
+            "length": { "bsonType": "double" },
+            "width": { "bsonType": "double" },
+            "height": { "bsonType": "double" },
+            "maxWeight": { "bsonType": "double" }
+          }
+        },
+        "placements": {
+          "bsonType": "array",
+          "description": "货物放置列表"
+        },
+        "volumeUtilization": { "bsonType": "double", "description": "体积利用率" },
+        "weightUtilization": { "bsonType": "double", "description": "载重利用率" },
+        "totalVolume": { "bsonType": "double", "description": "总体积(m³)" },
+        "totalWeight": { "bsonType": "double", "description": "总重量(kg)" },
+        "score": { "bsonType": "double", "description": "综合评分" }
+      }
+    },
+    "remark": {
+      "bsonType": "string",
+      "description": "备注"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "description": "创建时间"
+    },
+    "updatedAt": {
+      "bsonType": "timestamp",
+      "description": "更新时间"
+    }
+  }
+}

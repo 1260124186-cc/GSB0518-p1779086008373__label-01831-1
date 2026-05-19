@@ -1,0 +1,57 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "AI 智能配载器"
+      }
+    },
+    {
+      "path": "pages/cargo/index",
+      "style": {
+        "navigationBarTitleText": "货物清单"
+      }
+    },
+    {
+      "path": "pages/result/index",
+      "style": {
+        "navigationBarTitleText": "装载方案"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "AI 智能配载器",
+    "navigationBarBackgroundColor": "#2563eb",
+    "backgroundColor": "#f1f5f9",
+    "app-plus": {
+      "titleNView": false
+    }
+  },
+  "tabBar": {
+    "color": "#94a3b8",
+    "selectedColor": "#2563eb",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/cargo/index",
+        "text": "货物清单",
+        "iconPath": "static/tab/cargo.png",
+        "selectedIconPath": "static/tab/cargo-active.png"
+      },
+      {
+        "pagePath": "pages/result/index",
+        "text": "装载方案",
+        "iconPath": "static/tab/result.png",
+        "selectedIconPath": "static/tab/result-active.png"
+      }
+    ]
+  }
+}
